@@ -190,7 +190,7 @@ export default function Home() {
                 <motion.div
                   key={index}
                   whileHover={{ y: -5 }}
-                  className="mb-6 break-inside-avoid rounded-xl overflow-hidden bg-stone-100 shadow-sm hover:shadow-xl transition-all duration-300 border-4 border-stone-300"
+                  className="mb-6 break-inside-avoid rounded-xl overflow-hidden bg-stone-100 shadow-sm hover:shadow-xl transition-all duration-300 border-4 border-white"
                 >
                   <img
                     src={src}
