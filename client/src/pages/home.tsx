@@ -4,7 +4,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { useToast } from "@/hooks/use-toast";
 
-import logoImg from "@/assets/animals/logo.png";
+import logoImg from "@/assets/animals/g2.png";
 import heroImg from "@/assets/animals/hero.jpg";
 import featureImg from "@/assets/animals/feature.jpg";
 import g1 from "@/assets/animals/g1.png";
