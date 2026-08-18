@@ -141,10 +141,10 @@ export default function Home() {
                   <h2 className="text-4xl md:text-5xl font-black tracking-tight text-stone-950">Welcome to Animal World.</h2>
                   <div className="space-y-6 text-lg text-stone-800 leading-relaxed border-l-4 border-emerald-500 pl-6">
                     <p>
-                      ChatGPT then reached out to the <strong className="text-stone-950">creator himself</strong> to work together and co-sign it directly.
+                      ChatGPT reached out to the trend's original creator, <strong className="text-stone-950">Numan</strong>, to co-sign and work together on these designs.
                     </p>
                     <p>
-                      Now we have the creator, <strong className="text-stone-950">Numan</strong>, working alongside ChatGPT itself. He calls the whole universe of designs <strong className="text-stone-950">Animal World</strong>.
+                      <strong className="text-stone-950">Numan x ChatGPT.</strong> The universe of these designs is called <strong className="text-stone-950">Animal World</strong>. Fees are all going to the trends creator.
                     </p>
                   </div>
                   <div className="pt-4 font-sans flex flex-wrap gap-4">
