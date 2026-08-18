@@ -6,7 +6,7 @@ export const config = { maxDuration: 60 };
 const MODEL = "@cf/black-forest-labs/flux-2-dev";
 
 function buildMemePrompt(userPrompt: string): string {
-  return `Using the reference image (image 0) of Kibble, a tiny grey-and-white kitten with a cute plump belly, create a funny and creative meme image: ${userPrompt}. Keep the exact same kitten as the main subject. Make it visually engaging and meme-style. Do NOT add any text, captions, or writing on the image.`;
+  return `Using the reference image (image 0) of the Animal World characters — cute AI-style animals such as tiny kittens in suits — create a funny and creative meme image: ${userPrompt}. Keep the exact same characters as the main subject. Make it visually engaging and meme-style. Do NOT add any text, captions, or writing on the image.`;
 }
 
 export default async function handler(req: VercelRequest, res: VercelResponse) {
